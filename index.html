@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ESA | MVI Photo Upload</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Arial, sans-serif; background: #f4f4f4; color: #333; }
+
+  .header-bar { background: #F5A623; height: 6px; }
+
+  .hero {
+    background: linear-gradient(135deg, #2c2c2c 0%, #444 100%);
+    color: #fff;
+    padding: 40px 30px 36px;
+    text-align: center;
+  }
+  .hero h1 { font-size: 1.7rem; font-weight: 700; margin-bottom: 10px; color: #F5A623; }
+  .hero p { font-size: 0.97rem; line-height: 1.7; max-width: 680px; margin: 0 auto; color: #e0e0e0; }
+
+  .instructions {
+    background: #fff;
+    margin: 24px auto;
+    max-width: 720px;
+    border-radius: 8px;
+    padding: 24px 28px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    border-left: 5px solid #F5A623;
+  }
+  .instructions h2 { font-size: 1.1rem; color: #2c2c2c; margin-bottom: 12px; }
+  .instructions ul { padding-left: 20px; }
+  .instructions ul li { font-size: 0.93rem; line-height: 1.8; color: #444; }
+
+  .links-section { max-width: 720px; margin: 0 auto 30px; padding: 0 16px; }
+  .links-section h2 { font-size: 1.1rem; color: #2c2c2c; margin-bottom: 14px; text-align: center; letter-spacing: 0.5px; }
+
+  .link-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.07);
+    text-decoration: none;
+    color: #333;
+    transition: transform 0.15s, box-shadow 0.15s;
+    border-left: 5px solid #F5A623;
+  }
+  .link-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 14px rgba(245,166,35,0.25);
+  }
+  .link-card .label { font-weight: 600; font-size: 1rem; }
+  .link-card .sublabel { font-size: 0.8rem; color: #888; margin-top: 2px; }
+  .link-card .arrow {
+    background: #F5A623;
+    color: #fff;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+  }
+
+  .footer-bar { background: #F5A623; height: 6px; }
+  footer {
+    text-align: center;
+    padding: 18px;
+    font-size: 0.8rem;
+    background: #2c2c2c;
+    color: #aaa;
+  }
+  footer span { color: #F5A623; }
+</style>
+</head>
+<body>
+
+<div class="header-bar"></div>
+
+<div class="hero">
+  <h1>Microcystis Visual Index (MVI) Photo Upload</h1>
+  <p>We are developing an AI-based image identifier to recognize and classify varying levels of <em>Microcystis</em> algal blooms. To strengthen our image classifier, we are seeking photos from biologists and field professionals captured across different locations, bloom conditions, lighting, weather, and viewing angles.</p>
+</div>
+
+<div class="instructions">
+  <h2>📋 How to Upload Your Photos</h2>
+  <ul>
+    <li>Select the upload folder below that best matches the <strong>observed bloom level</strong> in your photo(s).</li>
+    <li>If the bloom level is uncertain, please use the <strong>"MVI Level Unknown"</strong> folder.</li>
+    <li>Photos from <strong>multiple locations, conditions, and angles</strong> are especially valuable.</li>
+    <li>You will be prompted to enter your name and email before uploading — no Egnyte account is required.</li>
+    <li>For questions or assistance, please contact <strong>Holly Bowers</strong> at <a href="mailto:bowers@ccandr.org" style="color:#F5A623;">bowers@ccandr.org</a>.</li>
+  </ul>
+</div>
+
+<div class="links-section">
+  <h2>SELECT YOUR BLOOM LEVEL TO UPLOAD</h2>
+
+  <a class="link-card" href="https://oneesa.egnyte.com/ul/bXmD9GEfLZ" target="_blank">
+    <div>
+      <div class="label">MVI Level 1</div>
+      <div class="sublabel">Tap to upload photos for Level 1 bloom severity</div>
+    </div>
+    <div class="arrow">→</div>
+  </a>
+
+  <a class="link-card" href="https://oneesa.egnyte.com/ul/Nckn2R8ZTi" target="_blank">
+    <div>
+      <div class="label">MVI Level 2</div>
+      <div class="sublabel">Tap to upload photos for Level 2 bloom severity</div>
+    </div>
+    <div class="arrow">→</div>
+  </a>
+
+  <a class="link-card" href="https://oneesa.egnyte.com/ul/KsEfCKyut2" target="_blank">
+    <div>
+      <div class="label">MVI Level 3</div>
+      <div class="sublabel">Tap to upload photos for Level 3 bloom severity</div>
+    </div>
+    <div class="arrow">→</div>
+  </a>
+
+  <a class="link-card" href="https://oneesa.egnyte.com/ul/Cghs7FOsij" target="_blank">
+    <div>
+      <div class="label">MVI Level 4</div>
+      <div class="sublabel">Tap to upload photos for Level 4 bloom severity</div>
+    </div>
+    <div class="arrow">→</div>
+  </a>
+
+  <a class="link-card" href="https://oneesa.egnyte.com/ul/gJ0m9nj1b4" target="_blank">
+    <div>
+      <div class="label">MVI Level 5</div>
+      <div class="sublabel">Tap to upload photos for Level 5 bloom severity</div>
+    </div>
+    <div class="arrow">→</div>
+  </a>
+
+  <a class="link-card" href="https://oneesa.egnyte.com/ul/8JYR3D0AKd" target="_blank">
+    <div>
+      <div class="label">MVI Level Unknown</div>
+      <div class="sublabel">Not sure of the bloom level? Upload here</div>
+    </div>
+    <div class="arrow">→</div>
+  </a>
+</div>
+
+<div class="footer-bar"></div>
+<footer>
+  &copy; 2026 <span>Environmental Science Associates (ESA)</span> &nbsp;|&nbsp; Secure uploads powered by Egnyte
+</footer>
+
+</body>
+</html>
